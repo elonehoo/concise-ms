@@ -1,7 +1,7 @@
 {
   "name": "@elonehoo/concise-ms",
   "version": "0.0.6",
-  "packageManager": "pnpm@12.23.0",
+  "packageManager": "pnpm@12.26.0",
   "description": "understandable milliseconds",
   "author": "Elone Hoo <hi@elonehoo.me>",
   "license": "MIT",
@@ -37,11 +37,11 @@
     "@vitest/coverage-v8": "^5.1.2",
     "bumpp": "12.3.0",
     "eslint": "10.16.0",
-    "pnpm": "12.23.0",
+    "pnpm": "12.26.0",
     "rimraf": "6.1.4",
     "typescript": "npm:@typescript/typescript6@6.0.2",
     "unbuild": "3.6.1",
-    "vite": "8.4.0",
+    "vite": "8.4.1",
     "vitest": "^5.1.2"
   }
 }
